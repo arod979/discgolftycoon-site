@@ -16,3 +16,5 @@ table { border-collapse: collapse; width: 100%; background: #fff; }
 th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #ddd; }
 footer { max-width: 720px; margin: 0 auto; padding: 20px; font-size: 0.9rem; color: #555; border-top: 1px solid #ddd; }
 a { color: var(--blue); }
+
+.banner { display: block; width: 100%; height: auto; border-radius: 10px; image-rendering: pixelated; margin-bottom: 8px; }
