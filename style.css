@@ -18,3 +18,5 @@ footer { max-width: 720px; margin: 0 auto; padding: 20px; font-size: 0.9rem; col
 a { color: var(--blue); }
 
 .banner { display: block; width: 100%; height: auto; border-radius: 10px; image-rendering: pixelated; margin-bottom: 8px; }
+img { max-width: 100%; height: auto; }
+html, body { overflow-x: hidden; }
